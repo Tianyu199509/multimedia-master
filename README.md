@@ -4,7 +4,7 @@
 ![Python](https://img.shields.io/badge/python-3.8+-blue.svg)
 ![PyQt6](https://img.shields.io/badge/PyQt-6.0+-green.svg)
 
-一个强大且易用的本地媒体处理工具箱。集成视频处理、音频合并、GIF转换、图片压缩等多种功能，基于 ffmpeg 和 NVIDIA 硬件加速技术，专为创作者设计。
+一个强大且易用的本地媒体处理工具箱。集成视频处理、音频合并、GIF转换、图片压缩等多种功能，基于 ffmpeg 和 NVIDIA 硬件加速技术，主要是为了解决自己工作中的一些痛点，目前打包了一个win版本的，mac版本的可以自己编译打包。或者联系我打包也可以。
 
 <img width="1100" height="880" alt="image" src="https://github.com/user-attachments/assets/c4d6d846-4e2f-47d5-a7af-92cf1ac34c01" />
 
