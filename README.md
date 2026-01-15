@@ -6,15 +6,23 @@
 
 一个强大且易用的本地媒体处理工具箱。集成视频处理、音频合并、GIF转换、图片压缩等多种功能，基于 ffmpeg 和 NVIDIA 硬件加速技术，专为创作者设计。
 
-![Screenshot](docs/screenshot.png) *(请自行添加截图)*
+<img width="1100" height="880" alt="image" src="https://github.com/user-attachments/assets/c4d6d846-4e2f-47d5-a7af-92cf1ac34c01" />
 
 ## ✨ 核心功能
 
-*   **🎬 视频批处理**: 格式转换、CRF 智能压缩、分辨率调整、静音、时长裁剪、倒放+正放循环。
-*   **🎵 音频合并**: 支持 MP3/WAV/FLAC 等多格式无损合并，可视化波形进度。
-*   **🖼️ 全能压缩**: 智能压缩图片 (JPG/WebP/PNG)、视频 (H.264/H.265) 和 GIF，大幅缩减体积。
 *   **⚡ 硬件加速**: 自动检测 NVIDIA 显卡，利用 NVENC 核心极速转码。
+*   **🎬 视频批处理**: 格式转换、CRF 智能压缩、分辨率调整、静音、时长裁剪、倒放+正放循环。
+*   <img width="1100" height="850" alt="image" src="https://github.com/user-attachments/assets/806fad33-9d9c-428a-875e-eb60e070cbd2" />
+
+*   **🎵 音频合并**: 支持 MP3/WAV/FLAC 等多格式无损合并，可视化波形进度。
+*   <img width="1100" height="850" alt="image" src="https://github.com/user-attachments/assets/ede76a6f-2446-4331-a420-365cafda14e2" />
+
+*   **🖼️ 全能压缩**: 智能压缩图片 (JPG/WebP/PNG)、视频 (H.264/H.265) 和 GIF，大幅缩减体积。
+*   <img width="1100" height="850" alt="image" src="https://github.com/user-attachments/assets/16445d2a-ec28-4b34-af77-7014f948d9ac" />
+
 *   **🎞️ GIF 转换**: 视频转高质量 GIF/WebP 动图，支持色彩抖动优化。
+*   <img width="1100" height="850" alt="image" src="https://github.com/user-attachments/assets/57cc9395-6698-4e45-a00c-9e71224f1906" />
+
 
 ## 🛠️ 安装说明
 
